@@ -1,0 +1,160 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+html,body{
+height: 100%;
+    width: 100%    ;
+}
+
+.page{
+    height:100%;
+width: 100%;
+background-color: rgb(109, 230, 109);
+}
+
+.page2{
+  height:100% ;
+width: 100%;
+background-color: rgb(44, 129, 44)
+}
+.page3{
+ height:100% ;
+width: 100%;
+background-color: white;
+nav a{
+    margin-right: 20px;
+    text-decoration: none;
+}
+}
+nav{
+    display: flex;
+    text-transform: capitalize;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 1px solid gainsboro;
+    
+}
+.logo h1{
+    color: black;
+}
+.links a{
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 20px;
+    color: black;
+}
+.left img{
+    height: 360px;
+}
+span{
+    color:black;
+}
+.main-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+margin-top: 60px;
+}
+.right h1{
+    font-size: 40px;
+    margin-left: 20px;
+}
+.right p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+     font-size: 20px;
+     
+color: black;
+}
+.btn1{
+    background-color:transparent;
+    border: 1px solid black;
+padding: 10px 20px;
+border-radius: 5px;
+cursor: pointer;
+margin-left: 20px;
+}
+.btn2{
+       background-color:black;
+    border: 1px solid black;
+padding: 10px 20px;
+border-radius: 5px;
+cursor: pointer;
+color: white;
+}
+.main-container-2{
+    display: flex;
+align-items: center;
+justify-content: center;
+height: 100%;
+}
+.right-2 img{
+    height: 400px;
+margin-left: 50px;
+}
+.left-2 p{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.left-2{
+    padding: 30px 50px;
+    border: 1px solid white;
+}
+.left-2 button{
+       background-color:black;
+    border: 1px solid black;
+padding: 10px 20px;
+border-radius: 5px;
+cursor: pointer;
+color: white;  
+}
+.main-container-3{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+height: 100%;
+
+}
+.cards img{
+    height: 350px;
+    width: 350px;
+    border-color: 10px solid red;
+    display: flex;
+     border: 1px solid green;
+     border-radius: 50%;
+     width: 300px;
+    
+margin-left: 10px;
+}
+.cards h1{
+    align-items: center;
+    margin-left: 70px;
+    font-size: 30px;
+    margin-bottom: 50px;
+
+   
+
+}
+.cards span{
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: rgb(228, 32, 32);
+font-size: 40px;
+margin-left: 10px;
+
+}
+
+.page3 h1 {
+    text-align: center;
+font-size: 50px;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+padding: 20px;
+
+}
+
+
+
+
